@@ -97,6 +97,56 @@ http://me.mdmfista.com:80/play/live.php?mac=00:1A:79:B7:2C:3B&stream=895005&exte
 
 
 
+#EXTINF:-1 tvg-url="https://github.com/apistech/project/raw/refs/heads/main/epgs/guide.xml.gz" group-title="ShareExt@Relax" tvg-logo="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjIqLj7oZaJRQnilnaaiAALLtFq2SV0zcWqsc3Ugz_zs4Tw0w-DJ_t7gMzNYLJPkkx_9pZ3kuVEdtpsEUvM5PxVNQ3fLVlnMFIRB2fDL566Ex9hyphenhyphen7GSkTYRE1OoTJ8IWr8Lxp0pkoKQJGqHmGlzrf4vCINm8M7eoVG_Oi0bC_Y0OvY-QP_vqAdI8ecK5hY/s700/1000126899.jpg",RCTI (rplus)
+#EXTVLCOPT:http-user-agent=android-R+
+#EXTVLCOPT:http-referrer=https://www.rctiplus.com/
+https://rplus.inisemar.my.id/rcti.m3u8
+
+#EXTINF:-1 tvg-logo="https://thumbor.prod.vidiocdn.com/H-nyot3OCOIHY7qtKmguKyIUeBw=/230x230/filters:quality(70)/vidio-web-prod-livestreaming/uploads/livestreaming/square_image/870/ca65b5.png" group-title="ShareExt@Relax",MNC TV (rplus)
+#EXTVLCOPT:http-user-agent=android-R+
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64)
+#EXTVLCOPT:http-referrer=https://www.rctiplus.com/
+https://rplus.inisemar.my.id/mnctv.m3u8
+
+#EXTINF:-1 tvg-id="GTV.id@SD" tvg-url="https://github.com/apistech/project/raw/refs/heads/main/epgs/guide.xml.gz" tvg-logo="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhEEO6SWV1WPoW8gRIu3El7rlIcYunLvZFeXFHBa7FSwc42nHa4n2dJ4hsurz_pocrPyQftbubIeKHxM-jSTaHKddXr8wES-FNQT3zDERVs81bLfExatGyHJHv5KKxR_vdX7_2K4wWJCDNgPf2oiTlpQT1SYFZzivB4UYQN7zy5INTLbrDoWb_3FDHaS94/s700/GTVv2.png" group-title="ShareExt@Relax",GTV (rplus) 
+#EXTVLCOPT:http-user-agent=android-R+
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64)
+#EXTVLCOPT:http-referrer=https://www.rctiplus.com/
+https://rplus.inisemar.my.id/gtv.m3u8
+
+#EXTINF:-1 tvg-id="iNews.id@SD" tvg-logo="https://thumbor.prod.vidiocdn.com/BmeGg2IWkB_FAVPDviCk8gP8qcw=/230x230/filters:quality(70)/vidio-web-prod-livestreaming/uploads/livestreaming/square_image/5409/c40666.png" group-title="ShareExt@Relax",iNews (rplus)
+#EXTVLCOPT:http-user-agent=android-R+
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64)
+#EXTVLCOPT:http-referrer=https://www.rctiplus.com/
+https://rplus.inisemar.my.id/inews.m3u8
+
+
+#EXTINF:-1 tvg-url="https://github.com/apistech/project/raw/refs/heads/main/epgs/guide.xml.gz" group-title="ShareExt@Relax" tvg-logo="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjIqLj7oZaJRQnilnaaiAALLtFq2SV0zcWqsc3Ugz_zs4Tw0w-DJ_t7gMzNYLJPkkx_9pZ3kuVEdtpsEUvM5PxVNQ3fLVlnMFIRB2fDL566Ex9hyphenhyphen7GSkTYRE1OoTJ8IWr8Lxp0pkoKQJGqHmGlzrf4vCINm8M7eoVG_Oi0bC_Y0OvY-QP_vqAdI8ecK5hY/s700/1000126899.jpg",RCTI ()
+#EXTVLCOPT:http-user-agent=android-R+
+#EXTVLCOPT:http-user-agent=android-R+
+#EXTVLCOPT:http-referrer=https://www.rctiplus.com/
+https://xcpro.biz.id:443/play/dYV3B3XWN54ZV-b1bZJcnpiIYMGzjlT-EfHZTJD7G_g
+
+
+#EXTINF:-1 tvg-logo="https://thumbor.prod.vidiocdn.com/H-nyot3OCOIHY7qtKmguKyIUeBw=/230x230/filters:quality(70)/vidio-web-prod-livestreaming/uploads/livestreaming/square_image/870/ca65b5.png" group-title="ShareExt@Relax",MNC TV (linier)
+#EXTVLCOPT:http-user-agent=android-R+
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64)
+#EXTVLCOPT:http-referrer=https://www.rctiplus.com/
+https://linier-mnctv.rctiplus.id/mnctv-sdi-avc1_1000000=17-mp4a_96000=1.m3u8
+
+#EXTINF:-1 tvg-id="GTV.id@SD" tvg-url="https://github.com/apistech/project/raw/refs/heads/main/epgs/guide.xml.gz" tvg-logo="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhEEO6SWV1WPoW8gRIu3El7rlIcYunLvZFeXFHBa7FSwc42nHa4n2dJ4hsurz_pocrPyQftbubIeKHxM-jSTaHKddXr8wES-FNQT3zDERVs81bLfExatGyHJHv5KKxR_vdX7_2K4wWJCDNgPf2oiTlpQT1SYFZzivB4UYQN7zy5INTLbrDoWb_3FDHaS94/s700/GTVv2.png" group-title="ShareExt@Relax",GTV (linier) 
+#EXTVLCOPT:http-user-agent=android-R+
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64)
+#EXTVLCOPT:http-referrer=https://www.rctiplus.com/
+https://linier-gtv.rctiplus.id/gtv-sdi-avc1_1000000=7-mp4a_96000=1.m3u8
+
+#EXTINF:-1 tvg-id="iNews.id@SD" tvg-logo="https://thumbor.prod.vidiocdn.com/BmeGg2IWkB_FAVPDviCk8gP8qcw=/230x230/filters:quality(70)/vidio-web-prod-livestreaming/uploads/livestreaming/square_image/5409/c40666.png" group-title="ShareExt@Relax",iNews (linier)
+#EXTVLCOPT:http-user-agent=android-R+
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64)
+#EXTVLCOPT:http-referrer=https://www.rctiplus.com/
+https://linier-inews.rctiplus.id/inews-sdi-avc1_1000000=22-mp4a_96000=1.m3u8
+
+
 #EXTVLCOPT:http-referrer=https://www.rctiplus.com/
 #EXTVLCOPT:http-referrer=https://www.visionplus.id/
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/137.0.0.0 Mobile Safari/537.36
@@ -434,6 +484,10 @@ https://nextgenz.my.id/event/pidio/play.mpd?id=205&type=dash
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 14; Google TV Streamer Build/UTT3.240625.001.K5; wv) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/130.0.6723.60 Mobile Safari/537.36
 https://vidio123.mikrofast.web.id/vidio/205/index.mpd
 
+#EXTINF:-1 group-title="ShareExt@Relax" tvg-logo="https://i.postimg.cc/KvbHDrcf/indosiar-id.png",INDOSIAR (xcpro)
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) MPF.Players/537.36 (KHTML, like Gecko) Chrome/108.0.0.0 Safari/537.36
+https://xcpro.biz.id:443/play/dYV3B3XWN54ZV-b1bZJcnsM5HwvOUP-b6zZddY2tfdY
+
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/114.0.0.0 Safari/537.36
 #EXTVLCOPT:http-user-agent=ExoPlayerDemo/2.15.1 (Linux; Android 13) ExoPlayerLib/2.15.1
 #EXTINF:-1 tvg-logo="https://i.jimgur.com/KJpxxtL.jpeg" group-title="ShareExt@Relax",TVRI•Sport ▎Klik
@@ -445,6 +499,32 @@ https://filex.me:8443/live/1234567/7654321/302264.ts
 
 #EXTINF:-1 group-title="ShareExt@Relax" tvg-logo="https://i.postimg.cc/J7Z0hB2q/ezgif-84287ddb8ead5208.png",TW: ELTA SPORTs 1 FHD
 http://31.43.191.125:8080/679598496/Gegw6m5XxWFw/158834
+
+
+#EXTINF:-1 group-title="ShareExt@Relax" tvg-logo="https://piceltaott-elta.cdn.hinet.net/upload/channel/101_a4004c6c910cbec6345fa2015981ebd7.png",ELTA SPORT 1 (play)
+http://50.7.233.114:8278/eltasport1_twn/playlist.m3u8
+
+#EXTINF:-1 group-title="ShareExt@Relax" tvg-logo="https://piceltaott-elta.cdn.hinet.net/upload/channel/105_d2b9e073bcef1bdd395bfd9da7c0d44e.png",ELTA SPORT 2 (play)
+http://50.7.233.114:8278/eltasport2_twn/playlist.m3u8
+
+#EXTINF:-1 group-title="ShareExt@Relax" tvg-logo="https://piceltaott-elta.cdn.hinet.net/upload/channel/110_b229b1679884f5fc34980fbbe48d7cc9.png",ELTA SPORT 3 (play)
+http://50.7.233.114:8278/eltasport3_twn/playlist.m3u8
+
+#EXTINF:-1 group-title="ShareExt@Relax" tvg-logo="https://piceltaott-elta.cdn.hinet.net/upload/channel/115_pic_20230908113540.png",ELTA SPORT 4 (play)
+http://50.7.233.114:8278/eltasports4_twn/playlist.m3u8
+
+#EXTINF:-1 group-title="ShareExt@Relax" tvg-logo="https://thumb.wikimedia.org/wikipedia/commons/thumb/4/49/DAZN_1.svg/330px-DAZN_1.svg.png",DAZN 1 TAIWAN (play)
+http://50.7.233.114:8278/dazn1_twn/playlist.m3u8
+
+#EXTINF:-1 group-title="ShareExt@Relax" tvg-logo="https://thumb.wikimedia.org/wikipedia/commons/thumb/7/76/DAZN_2.svg/330px-DAZN_2.svg.png",DAZN 2 TAIWAN (play)
+http://50.7.233.114:8278/dazn2_twn/playlist.m3u8
+
+#EXTINF:-1 group-title="ShareExt@Relax" tvg-logo="https://i.postimg.cc/SQVBnQjy/ezgif-8da92bfb49f9eb8c.png",TVN SPORTS
+http://124.222.153.240/kakaotv/get_channel.php?channel=tvn_sports
+
+#EXTINF:-1 group-title="ShareExt@Relax" tvg-logo="https://logo.catvod.com/博斯無限台.png",BOSI UNLIMITED (play)
+http://50.7.233.114:8278/bosiunlimited_twn/playlist.m3u8
+
 
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/137.0.0.0 Mobile Safari/537.36
 #EXTINF:-1 group-title="ShareExt@Relax" tvg-logo="https://i.postimg.cc/P5RTyt7r/ezgif-8739420ec07149a5.png", ELTA SPORTS 2 (test)
