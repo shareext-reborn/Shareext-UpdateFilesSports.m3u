@@ -146,6 +146,30 @@ https://linier-gtv.rctiplus.id/gtv-sdi-avc1_1000000=7-mp4a_96000=1.m3u8
 #EXTVLCOPT:http-referrer=https://www.rctiplus.com/
 https://linier-inews.rctiplus.id/inews-sdi-avc1_1000000=22-mp4a_96000=1.m3u8
 
+#EXTINF:-1 tvg-logo="https://i.imgur.com/mx5WRd4.png" group-title="ShareExt@Relax", MEWATCH 2 (SHOPEE CUP) 
+#KODIPROP:inputstream.adaptive.license_type=clearkey 
+#KODIPROP:inputstream.adaptive.license_key=60dc08aae52f4c0b806a8e43f24a12c8:30d5b579966d822b215ec51a91d8a271 
+https://ls-mp02stg.eo-edgefunctions7.com/out/v1/3170252e3fb0453085f2f4b0f8401a6b/manifest.mpd 
+ 
+#EXTINF:-1 tvg-logo="https://i.imgur.com/S0M16SC.png" group-title="ShareExt@Relax", MEWATCH 5 (AFC TWO) 
+#KODIPROP:inputstream.adaptive.license_type=clearkey 
+#KODIPROP:inputstream.adaptive.license_key=91b9592c819246c68b3b08a1fe08ba22:fa0d80dfd865b34077bae44cd4a0c5e6 
+https://ls-mp04stg.eo-edgefunctions7.com/out/v1/400fc0702dee453bb33ebcc29466e58a/manifest.mpd 
+ 
+#EXTINF:-1 tvg-logo="https://i.imgur.com/YChMIgn.png" group-title="ShareExt@Relax", MEWATCH 6 (AFC TWO) 
+#KODIPROP:inputstream.adaptive.license_type=clearkey 
+#KODIPROP:inputstream.adaptive.license_key=d418f733ed224f9bb9c2b1589db22a20:6ed6fe26daa4b926810869ff60254ebb 
+https://ls-mp02stg.eo-edgefunctions7.com/out/v1/cc0fc82e76cb4e0093e81695284af443/manifest.mpd 
+ 
+#EXTINF:-1 tvg-logo="https://i.imgur.com/U24ym90.png" group-title="ShareExt@Relax", MEWATCH 7 (CARABAO) 
+#KODIPROP:inputstream.adaptive.license_type=clearkey 
+#KODIPROP:inputstream.adaptive.license_key=5332345367554fd39588283a2b949d02:8abcd0b3126923b068c26508e24c9f69 
+https://ls-mp04stg.eo-edgefunctions7.com/out/v1/5793335474d74566a8a0adfa260f22a9/manifest.mpd 
+ 
+#EXTINF:-1 tvg-logo="https://i.imgur.com/tcMR0Vb.png" group-title="ShareExt@Relax", MEWATCH 8 (SGP)
+#KODIPROP:inputstream.adaptive.license_type=clearkey 
+#KODIPROP:inputstream.adaptive.license_key=6658250dab6d496e80df5a28ffaa8100:7d144b673921e434609eb9354e445092 
+https://tglmp01.akamaized.net/out/v1/c404d0cfb23e4b1c89d4f6325e92a4e9/manifest.mpd
 
 #EXTVLCOPT:http-referrer=https://www.rctiplus.com/
 #EXTVLCOPT:http-referrer=https://www.visionplus.id/
