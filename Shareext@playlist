@@ -7,6 +7,62 @@ https://www.dropbox.com/s/4rwbpj055sws4nm/savagelove_avengershareext.mp4?dl=1
 #EXTINF:-1 tvg-logo="https://i.ibb.co.com/D8WHHTG/shareext-tvku-0nline.jpg" group-title="ShareExt@Relax",WELCOME@_SHAREEXT@!!!!
 https://www.dropbox.com/s/odrcf9c1jseu07a/ShareExt_adminGroup.mp4?dl=1
 
+#EXTVLCOPT:http-referrer=https://livetv.rkda.my.id/
+#EXTHTTP:{"User-Agent":"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36","Referer":"https://livetv.rkda.my.id/"}
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+#EXTINF:-1 tvg-logo="https://cdn.livesoccertv.com/tt/images/teams/indonesia/logos/arema-isl.png" group-title="SHAREEXT@ Upcoming - FOOTBALL", INDOSIAR.[09/12 15:30 WIB] Arema vs Malut United (Super League)
+https://cdnb.rkda.my.id/t/tRfkxbMvJ09olVvL2Q8FXg/1796797477/3897b566-43d7-4f1e-862b-1aa22932504a.m3u8
+
+#EXTVLCOPT:http-referrer=https://livetv.rkda.my.id/
+#EXTHTTP:{"User-Agent":"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36","Referer":"https://livetv.rkda.my.id/"}
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+#EXTINF:-1 tvg-logo="https://cdn.livesoccertv.com/tt/images/teams/indonesia/logos/persebaya.png" group-title="SHAREEXT@ Upcoming - FOOTBALL", INDOSIAR.[09/12 19:00 WIB] Persebaya Surabaya vs Dewa United (Super League) 
+https://cdnb.rkda.my.id/t/wrJi_HW4wekjYJhbj6hBlA/1796797217/3897b566-43d7-4f1e-862b-1aa22932504a.m3u8
+
+#KODIPROP:inputstream.adaptive.manifest_type=mpd
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=1444f4235529f183f0a5a486befe9cdb:e5e3fec67a1bb3472a2089c8a0a2557f
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+#EXTINF:-1 tvg-logo="https://cdn.livesoccertv.com/tt/images/teams/spain/logos/rayo-vallecano-madrid.png" group-title="SHAREEXT@ Upcoming - FOOTBALL", PREMIERSPORTS 1.[10/12 02:00 WIB] Rayo Vallecano vs Deportivo AlavÃ©s (La Liga) 
+https://otte.live.fly.ww.aiv-cdn.net/gru-nitro/live/clients/dash/enc/m6sqanvm2m/out/v1/f6beb46c6e9a4132ad739f3ca27df6aa/cenc.mpd
+
+#KODIPROP:inputstream.adaptive.manifest_type=mpd
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=69a5aa835a061ce64a630d1046727e40:d02feac8a999bd06bf4059bf33411749
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+#EXTINF:-1 tvg-logo="https://cdn.livesoccertv.com/tt/images/teams/england/logos/arsenal.png" group-title="SHAREEXT@ Upcoming - FOOTBALL", TNT Sports 1.[10/12 03:00 WIB] Arsenal vs Real Madrid (UEFA Champions League) 
+https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/rhf2dwosdt/out/v1/ee550d2a68d846c797e6ce4de2e8b76d/cenc.mpd
+
+#KODIPROP:inputstream.adaptive.manifest_type=mpd
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=f3df7843080ae743bf865dc5fdf64c68:567c863bc12eb74788ea74888c042e1b
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+#EXTINF:-1 tvg-logo="https://cdn.livesoccertv.com/tt/images/teams/england/logos/liverpool.png" group-title="SHAREEXT@ Upcoming - FOOTBALL", TNT Sports 2.[10/12 03:00 WIB] Liverpool vs Porto (UEFA Champions League) 
+https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/puehlftk5j/out/v1/f7f0da1ee112481ca0024e6d4dd97f4a/cenc.mpd
+
+#EXTVLCOPT:http-referrer=https://livetv.rkda.my.id/
+#EXTHTTP:{"User-Agent":"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36","Referer":"https://livetv.rkda.my.id/"}
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+#EXTINF:-1 tvg-logo="https://cdn.livesoccertv.com/tt/images/teams/indonesia/logos/persijap.png" group-title="SHAREEXT@ Upcoming - FOOTBALL", Indosiar.[10/12 19:00 WIB] Persijap vs Persita (Super League) 
+https://cdna.rkda.my.id/t/Tvs7nnk4VSXcHaU1oUZqXg/1796796825/3897b566-43d7-4f1e-862b-1aa22932504a.m3u8
+
+#KODIPROP:inputstream.adaptive.manifest_type=mpd
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=69a5aa835a061ce64a630d1046727e40:d02feac8a999bd06bf4059bf33411749
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+#EXTINF:-1 tvg-logo="https://cdn.livesoccertv.com/tt/images/teams/england/logos/crystal-palace.png" group-title="SHAREEXT@ Upcoming - FOOTBALL", TNT Sports 1.[14/12 02:00 WIB] Crystal Palace vs Manchester United (Premier League)
+https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/rhf2dwosdt/out/v1/ee550d2a68d846c797e6ce4de2e8b76d/cenc.mpd
+
+#KODIPROP:inputstream.adaptive.manifest_type=mpd
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=1444f4235529f183f0a5a486befe9cdb:e5e3fec67a1bb3472a2089c8a0a2557f
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+#EXTINF:-1 tvg-logo="https://cdn.livesoccertv.com/tt/images/teams/spain/logos/real-madrid.png" group-title="SHAREEXT@ Upcoming - FOOTBALL", PREMIER SPORTS 1.[14/12 03:00 WIB] Real Madrid vs Osasuna (La Liga)
+https://otte.live.fly.ww.aiv-cdn.net/gru-nitro/live/clients/dash/enc/m6sqanvm2m/out/v1/f6beb46c6e9a4132ad739f3ca27df6aa/cenc.mpd
+
+
+
+
 
 #EXTINF:-1 tvg-logo="http://picon.tivi-ott.net:25461/picon/NEDERLAND/ChampionsLeague.png" group-title="SHAREEXT@ ┃UCL┃ CHAMPIONS LEAGUE",┃UCL┃ ZIGGO SPORT 1 HD [NL]
 http://me.mdmfista.com:80/play/live.php?mac=00:1A:79:B7:2C:3B&stream=894968&extension=ts&play_token=LEwOxQcokG
@@ -4088,12 +4144,6 @@ http://xtreme-tv.is:18800/r8xbAmxX/fzdHRMx/72617
 #EXTINF:-1 tvg-logo="https://i.ibb.co.com/n1GRXhD/Skysport-shareext.png" group-title="SHAREEXT@ NZ & AUS || SPORTS", AT: Sky Sport Austria 4 HD
 http://xtreme-tv.is:18800/r8xbAmxX/fzdHRMx/72618
 
-#EXTINF:-1 tvg-logo="https://i.ibb.co.com/2YspMjBW/shareext-logo-australia.png" group-title="SHAREEXT@ NZ & AUS || SPORTS", AU: BEIN SPORTS 1
-http://dns1.hsk8f.cyou:80/YBqpkhgz/ADA3BAD8/529548
-#EXTINF:-1 tvg-logo="https://i.ibb.co.com/2YspMjBW/shareext-logo-australia.png" group-title="SHAREEXT@ NZ & AUS || SPORTS", AU: BEIN SPORTS 2
-http://dns1.hsk8f.cyou:80/YBqpkhgz/ADA3BAD8/529547
-#EXTINF:-1 tvg-logo="https://i.ibb.co.com/2YspMjBW/shareext-logo-australia.png" group-title="SHAREEXT@ NZ & AUS || SPORTS", AU: BEIN SPORTS 3
-http://dns1.hsk8f.cyou:80/YBqpkhgz/ADA3BAD8/529546
 #EXTINF:-1 tvg-logo="https://i.ibb.co.com/2YspMjBW/shareext-logo-australia.png" group-title="SHAREEXT@ NZ & AUS || SPORTS", AU: ESPN 1
 http://dns1.hsk8f.cyou:80/YBqpkhgz/ADA3BAD8/529545
 #EXTINF:-1 tvg-logo="https://i.ibb.co.com/2YspMjBW/shareext-logo-australia.png" group-title="SHAREEXT@ NZ & AUS || SPORTS", AU: ESPN 2
