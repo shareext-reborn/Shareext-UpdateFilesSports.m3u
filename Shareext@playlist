@@ -10,14 +10,16 @@ https://www.dropbox.com/s/odrcf9c1jseu07a/ShareExt_adminGroup.mp4?dl=1
 #EXTVLCOPT:http-referrer=https://livetv.rkda.my.id/
 #EXTHTTP:{"User-Agent":"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36","Referer":"https://livetv.rkda.my.id/"}
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
-#EXTINF:-1 tvg-logo="https://cdn.livesoccertv.com/tt/images/teams/indonesia/logos/arema-isl.png" group-title="SHAREEXT@ Upcoming - FOOTBALL", INDOSIAR.[09/12 15:30 WIB] Arema vs Malut United (Super League)
-https://cdnb.rkda.my.id/t/tRfkxbMvJ09olVvL2Q8FXg/1796797477/3897b566-43d7-4f1e-862b-1aa22932504a.m3u8
+#EXTINF:-1 tvg-logo="https://cdn.livesoccertv.com/tt/images/teams/indonesia/logos/arema-isl.png" group-title="SHAREEXT@ Upcoming - FOOTBALL", INDOSIAR.(Super∆League)
+http://123.253.54.61:8000/hls/a52/index.m3u8
+##https://cdnb.rkda.my.id/t/tRfkxbMvJ09olVvL2Q8FXg/1796797477/3897b566-43d7-4f1e-862b-1aa22932504a.m3u8
 
 #EXTVLCOPT:http-referrer=https://livetv.rkda.my.id/
 #EXTHTTP:{"User-Agent":"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36","Referer":"https://livetv.rkda.my.id/"}
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
-#EXTINF:-1 tvg-logo="https://cdn.livesoccertv.com/tt/images/teams/indonesia/logos/persebaya.png" group-title="SHAREEXT@ Upcoming - FOOTBALL", INDOSIAR.[09/12 19:00 WIB] Persebaya Surabaya vs Dewa United (Super League) 
-https://cdnb.rkda.my.id/t/wrJi_HW4wekjYJhbj6hBlA/1796797217/3897b566-43d7-4f1e-862b-1aa22932504a.m3u8
+#EXTINF:-1 tvg-logo="https://cdn.livesoccertv.com/tt/images/teams/indonesia/logos/persebaya.png" group-title="SHAREEXT@ Upcoming - FOOTBALL", INDOSIAR (.SuperLeague.) 
+http://aflaxtv.xyz:8080//live/F33848/cbd9779b/162138.ts
+##https://cdnb.rkda.my.id/t/wrJi_HW4wekjYJhbj6hBlA/1796797217/3897b566-43d7-4f1e-862b-1aa22932504a.m3u8
 
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
 #KODIPROP:inputstream.adaptive.license_type=clearkey
@@ -43,8 +45,9 @@ https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/puehlftk5j/out/v1
 #EXTVLCOPT:http-referrer=https://livetv.rkda.my.id/
 #EXTHTTP:{"User-Agent":"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36","Referer":"https://livetv.rkda.my.id/"}
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
-#EXTINF:-1 tvg-logo="https://cdn.livesoccertv.com/tt/images/teams/indonesia/logos/persijap.png" group-title="SHAREEXT@ Upcoming - FOOTBALL", Indosiar.[10/12 19:00 WIB] Persijap vs Persita (Super League) 
-https://cdna.rkda.my.id/t/Tvs7nnk4VSXcHaU1oUZqXg/1796796825/3897b566-43d7-4f1e-862b-1aa22932504a.m3u8
+#EXTINF:-1 tvg-logo="https://cdn.livesoccertv.com/tt/images/teams/indonesia/logos/persijap.png" group-title="SHAREEXT@ Upcoming - FOOTBALL", Indosiar (Super League) 
+https://filex.me:8443//live/1234567/7654321/302264.ts
+##https://cdna.rkda.my.id/t/Tvs7nnk4VSXcHaU1oUZqXg/1796796825/3897b566-43d7-4f1e-862b-1aa22932504a.m3u8
 
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
 #KODIPROP:inputstream.adaptive.license_type=clearkey
