@@ -674,6 +674,32 @@ http://31.43.191.125:8080/live/restream/restream/34327.ts
 #EXTINF:-1 group-title="ShareExt@Relax" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/c/c8/Indosiar_2015.svg/1280px-Indosiar_2015.svg.png", INDOSIAR_vip.2
 http://31.43.191.125:8080/live/vip9781785523997/cf645f65dca1/34327.ts
 
+
+#EXTINF:-1 tvg-logo="https://i.ibb.co.com/D8WHHTG/shareext-tvku-0nline.jpg" group-title="ShareExt@Relax", SBS SPORTS (KOREA)
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64)
+http://mnet.x10.mx/koreaiptv/gorealra.php/.m3u8?channelPath=sbsespnpc&streamName=sbsespn2
+
+#EXTINF:-1 tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTa1XRJxlnaqk7npLH1co4BRc4a5ARj2tQDP0EDbKWbkriQf9ahbqwg3c4M&s=10" group-title="ShareExt@Relax", S SPORT 1
+#EXTVLCOPT:http-referrer=https://mahsunsports.xyz/
+#EXTVLCOPT:http-origin=https://mahsunsports.xyz/
+https://andro.evrenesoglu101.click/checklist/androstreamlivess1.m3u8
+
+#EXTINF:-1 tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTa1XRJxlnaqk7npLH1co4BRc4a5ARj2tQDP0EDbKWbkriQf9ahbqwg3c4M&s=10" group-title="ShareExt@Relax", S SPORT 2
+#EXTVLCOPT:http-referrer=https://mahsunsports.xyz/
+#EXTVLCOPT:http-origin=https://mahsunsports.xyz/
+https://andro.evrenesoglu101.click/checklist/androstreamlivess2.m3u8
+
+#EXTINF:-1 tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRvYuj_heX1Ldo9XJQ4cRAl0MtLV9vT_Fg77XCgcDsUXQ&s" group-title="ShareExt@Relax",MOJI TV SPORT
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Mobile Safari/537.36
+https://tv.canal86.my.id/rkda/drm/moji-sd.m3u8
+
+#EXTINF:-1 tvg-logo="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiKgQixHIK5WySS43Uo1MfxgMWCMXSASM6g_9uzLJTc8NzXbHwgi5S1SSEbxvhiVghuJMy_QycvCDglwx4Ghs_3pXf4iI191paLryqHPB2GBTTZF-Rx2EPAWtNi7QJUO7K3-DnIBTNCWLcBnxeufzQkYE16qziZBa4eEEFfna3yi7Q3QXXVa-2XIp_uhw/s901/IMG_20230206_180318.JPG" group-title="ShareExt@Relax", VOLLEYBALL TV(mpd)
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=9009b7189e3e68cc09d17811f2beb55a:dd3f96a94c909da48ff40c92aabf8cf3
+#EXTVLCOPT:http-user-agent=Mozilla/5.0
+https://otte.live.fly.ww.aiv-cdn.net/gru-nitro/live/clients/dash-sd/enc/4yiko4it8k/out/v1/b77dd424c745443aba2f3f88d418f797/cenc-sd.mpd
+
+
 #EXTVLCOPT:http-user-agent=VidioPlayer/6.41.11
 #EXTVLCOPT:http-referrer=http://www.vidio.com/
 #EXTVLCOPT:http-origin=http://www.vidio.com
