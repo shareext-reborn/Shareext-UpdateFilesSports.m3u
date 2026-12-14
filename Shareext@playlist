@@ -464,40 +464,21 @@ https://d6m3sfa7e58z5.cloudfront.net/out/v1/2e55bc8199044c27b1dbb827af65a04f/ind
 https://d6m3sfa7e58z5.cloudfront.net/out/v1/fe4d00f07e2f43b789102b84b4d243a9/index.mpd
 
 
-
-#EXTINF:-1 group-title="ShareExt@Relax" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/c/c8/Indosiar_2015.svg/1280px-Indosiar_2015.svg.png", INDOSIAR (play)
-http://50.7.233.114:8278/Gtv/playlist.m3u8
-#EXTINF:-1 tvg-id="RCTI.id" tvg-name="RCTI" tvg-logo="https://abestreaming.com/logo/fixtv/RCTI.png" group-title="ShareExt@Relax", RCTI (play)
-http://50.7.233.114:8278/Rcti/playlist.m3u8
-#EXTINF:-1 group-title="ShareExt@Relax" tvg-logo="https://raw.githubusercontent.com/apistech/project/refs/heads/main/logo/imageCir_MNC-180x180_2025_11_06_13_06_02.jpg", MNCTV (play)
-http://50.7.233.114:8278/Mnctv/playlist.m3u8
-#EXTINF:-1 group-title="ShareExt@Relax" tvg-logo="https://i.ibb.co.com/N3HbgWQ/IMG-20220828-165715.jpg", ANTV (play)
-http://50.7.233.114:8278/Antv/playlist.m3u8
-#EXTINF:-1 group-title="ShareExt@Relax" tvg-logo="https://i.ibb.co.com/N3HbgWQ/IMG-20220828-165715.jpg", TVONE (play)
-http://50.7.233.114:8278/Tvone/playlist.m3u8
-#EXTINF:-1 group-title="ShareExt@Relax" tvg-logo="https://i.ibb.co.com/N3HbgWQ/IMG-20220828-165715.jpg", TRANS7 (play)
-http://50.7.233.114:8278/Trans7_eko/playlist.m3u8
-#EXTINF:-1 group-title="ShareExt@Relax" tvg-logo="https://i.ibb.co.com/N3HbgWQ/IMG-20220828-165715.jpg", TRANSTV (play)
-http://50.7.233.114:8278/Transtv/playlist.m3u8
-#EXTINF:-1 group-title="ShareExt@Relax" tvg-logo="https://i.ibb.co.com/N3HbgWQ/IMG-20220828-165715.jpg", RAJAWALI TV (play)
-http://50.7.233.114:8278/Rtv/playlist.m3u8
-
-
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/137.0.0.0 Mobile Safari/537.36
 #EXTINF:-1 group-title="ShareExt@Relax" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/c/c8/Indosiar_2015.svg/1280px-Indosiar_2015.svg.png", INDOSIAR (test)
-http://royaltv.world:25461/live/S1048/9886/105.ts
+http://royaltv.world:25461/live/S1038/9863/105.ts
 
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/137.0.0.0 Mobile Safari/537.36
 #EXTINF:-1 group-title="ShareExt@Relax" tvg-logo="https://raw.githubusercontent.com/apistech/project/refs/heads/main/logo/image_ch_sctv.png", SCTV (test)
-http://royaltv.world:25461/live/S1048/9886/101.ts
+http://royaltv.world:25461/live/S1038/9863/101.ts
 
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/137.0.0.0 Mobile Safari/537.36
 #EXTINF:-1 tvg-id="RCTI.id" tvg-name="RCTI" tvg-logo="https://abestreaming.com/logo/fixtv/RCTI.png" group-title="ShareExt@Relax", RCTI (test)
-http://royaltv.world:25461/live/S1048/9886/100.ts
+http://royaltv.world:25461/live/S1038/9863/100.ts
 
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/137.0.0.0 Mobile Safari/537.36
 #EXTINF:-1 group-title="ShareExt@Relax" tvg-logo="https://raw.githubusercontent.com/apistech/project/refs/heads/main/logo/imageCir_MNC-180x180_2025_11_06_13_06_02.jpg", MNCTV (test)
-http://royaltv.world:25461/live/S1048/9886/23531.ts
+http://royaltv.world:25461/live/S1038/9863/23531.ts
 
 #EXTINF:-1 tvg-id="RCTI.id" tvg-name="RCTI" tvg-logo="https://abestreaming.com/logo/fixtv/RCTI.png" group-title="ShareExt@Relax", ID: RCTI HD
 https://filex.me:8443/live/1234567/7654321/302297.ts
@@ -515,29 +496,23 @@ https://r-plus.sedotcw3.workers.dev/index.m3u8?id=rcti
 ##KODIPROP:inputstream.adaptive.license_key=https://vision.mikrofast.web.id/license?id=1
 https://dsgtq5sngxkde.cloudfront.net/rcti/index.m3u8
 
-#EXTINF:-1 group-title="ShareExt@Relax" tvg-logo="https://i.imgur.com/3g3oZ5a.png", TV OKEY (malay)
-http://50.7.233.114:8278/TV5/playlist.m3u8
-
 #EXTINF:-1 group-title="ShareExt@Relax" tvg-logo="https://upload.wikimedia.org/wikipedia/en/b/b2/Sukan_RTM_1_April.png", SUKAN RTM (malay)
 http://167.88.62.43:64028/0.ts
 
-#EXTINF:-1 group-title="ShareExt@Relax" tvg-logo="https://upload.wikimedia.org/wikipedia/en/b/b2/Sukan_RTM_1_April.png", SUKAN RTM (B)(malay)
-http://50.7.233.114:8278/Rtmsport/playlist.m3u8
-
 #EXTINF:-1 group-title="ShareExt@Relax" tvg-logo="https://i.ibb.co.com/TqmZsKsb/shareext-logo-Thailand.png", TH: TRUE SPORTS 1
-http://31.43.191.125:8080/679598496/Gegw6m5XxWFw/157333
+http://31.43.191.125:8080/restream/restream/157333
 #EXTINF:-1 group-title="ShareExt@Relax" tvg-logo="https://i.ibb.co.com/TqmZsKsb/shareext-logo-Thailand.png", TH: TRUE SPORTS 2
-http://31.43.191.125:8080/679598496/Gegw6m5XxWFw/157332
+http://31.43.191.125:8080/restream/restream/157332
 #EXTINF:-1 group-title="ShareExt@Relax" tvg-logo="https://i.ibb.co.com/TqmZsKsb/shareext-logo-Thailand.png", TH: TRUE SPORTS 3
-http://31.43.191.125:8080/679598496/Gegw6m5XxWFw/157331
+http://31.43.191.125:8080/restream/restream/157331
 #EXTINF:-1 group-title="ShareExt@Relax" tvg-logo="https://i.ibb.co.com/TqmZsKsb/shareext-logo-Thailand.png", TH: TRUE SPORTS 5
-http://31.43.191.125:8080/679598496/Gegw6m5XxWFw/157330
+http://31.43.191.125:8080/restream/restream/157330
 #EXTINF:-1 group-title="ShareExt@Relax" tvg-logo="https://i.ibb.co.com/TqmZsKsb/shareext-logo-Thailand.png", TH: TRUE SPORTS 6
-http://31.43.191.125:8080/679598496/Gegw6m5XxWFw/157329
+http://31.43.191.125:8080/restream/restream/157329
 #EXTINF:-1 group-title="ShareExt@Relax" tvg-logo="https://i.ibb.co.com/TqmZsKsb/shareext-logo-Thailand.png", TH: TRUE SPORTS 7
-http://31.43.191.125:8080/679598496/Gegw6m5XxWFw/157334
+http://31.43.191.125:8080/restream/restream/157334
 #EXTINF:-1 group-title="ShareExt@Relax" tvg-logo="https://i.ibb.co.com/TqmZsKsb/shareext-logo-Thailand.png", TH: PPTV
-http://31.43.191.125:8080/679598496/Gegw6m5XxWFw/157386
+http://31.43.191.125:8080/restream/restream/157386
 
 #EXTVLCOPT:http-user-agent=ExoPlayerDemo/2.15.1 (Linux; Android 13) ExoPlayerLib/2.15.1
 #EXTINF:-1 tvg-logo="https://i.imgur.com/g12NBOV.jpeg" tvg-id="itzplay.id" group-title="ShareExt@Relax", SPOTV Golf+ (korea) 
@@ -597,7 +572,7 @@ http://tv.cloudcdn.me:80/live.ts?channelId=105349&uid=15301&deviceMac=00:1A:79:0
 #EXTINF:-1 group-title="ShareExt@Relax" tvg-logo="https://static.wikia.nocookie.net/logopedia/images/1/18/Sony_Sports_Ten_5.png",SONY SPORTS TEN 5
 http://tv.cloudcdn.me:80/live.ts?channelId=105350&uid=15301&deviceMac=00:1A:79:0E:F8:A1
 
-#EXTINF:-1 group-title="ShareExt@Relax" tvg-logo="https://i.postimg.cc/HnLRbbCc/bein-sports-1-qa-fr.png",BEIN SPORTS 1 (mpd)
+#EXTINF:-1 group-title="ShareExt@Relax" tvg-logo="https://i.postimg.cc/HnLRbbCc/bein-sports-1-qa-fr.png", BEIN SPORTS 1 (mpd)
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36
 #KODIPROP:inputstreamaddon=inputstream.adaptive
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
@@ -605,7 +580,7 @@ http://tv.cloudcdn.me:80/live.ts?channelId=105350&uid=15301&deviceMac=00:1A:79:0
 #KODIPROP:inputstream.adaptive.license_key=335dad778109954503dcbb21dc92015f:24bfd75d436cbf73168a2a2dccd40281
 https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/ghwcl6hv68/out/v1/83536910d8034e9b9895a20fbe1c1687/cenc.mpd
 
-#EXTINF:-1 group-title="ShareExt@Relax" tvg-logo="https://i.postimg.cc/gkn1JysF/bein-sports-2-qa.png",BEIN SPORTS 2 (mpd)
+#EXTINF:-1 group-title="ShareExt@Relax" tvg-logo="https://i.postimg.cc/gkn1JysF/bein-sports-2-qa.png", BEIN SPORTS 2 (mpd)
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36
 #KODIPROP:inputstreamaddon=inputstream.adaptive
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
@@ -613,7 +588,7 @@ https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/ghwcl6hv68/out/v1
 #KODIPROP:inputstream.adaptive.license_key=0b42be2664d7e811d04f3e504e0924c5:ae24090123b8c72ac5404dc152847cb8
 https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/8m8cd46i1t/out/v1/83985c68e4174e90a58a1f2c024be4c9/cenc.mpd
 
-#EXTINF:-1 group-title="ShareExt@Relax" tvg-logo="https://i.postimg.cc/pdtSqwHV/bein-sports-3-qa.png",BEIN SPORTS 3 (mpd)
+#EXTINF:-1 group-title="ShareExt@Relax" tvg-logo="https://i.postimg.cc/pdtSqwHV/bein-sports-3-qa.png", BEIN SPORTS 3 (mpd)
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36
 #KODIPROP:inputstreamaddon=inputstream.adaptive
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
@@ -698,8 +673,6 @@ http://31.43.191.125:8080/live/vip6821768502490/6c17bae55394/34327.ts
 http://31.43.191.125:8080/live/restream/restream/34327.ts
 #EXTINF:-1 group-title="ShareExt@Relax" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/c/c8/Indosiar_2015.svg/1280px-Indosiar_2015.svg.png", INDOSIAR_vip.2
 http://31.43.191.125:8080/live/vip9781785523997/cf645f65dca1/34327.ts
-#EXTINF:-1 group-title="ShareExt@Relax" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/c/c8/Indosiar_2015.svg/1280px-Indosiar_2015.svg.png", INDOSIAR_VIP.3
-http://31.43.191.125:8080/679598496/Gegw6m5XxWFw/34327
 
 #EXTVLCOPT:http-user-agent=VidioPlayer/6.41.11
 #EXTVLCOPT:http-referrer=http://www.vidio.com/
@@ -721,7 +694,7 @@ https://nextgenz.my.id/event/pidio/play.mpd?id=205&type=dash
 #EXTVLCOPT:http-referrer=https://m.vidio.com/
 #EXTVLCOPT:http-origin=https://m.vidio.com
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 14; Google TV Streamer Build/UTT3.240625.001.K5; wv) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/130.0.6723.60 Mobile Safari/537.36
-https://vidio123.mikrofast.web.id/vidio/205/index.mpd
+##https://vidio123.mikrofast.web.id/vidio/205/index.mpd
 
 #EXTINF:-1 group-title="ShareExt@Relax" tvg-logo="https://i.postimg.cc/KvbHDrcf/indosiar-id.png",INDOSIAR (xcpro)
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) MPF.Players/537.36 (KHTML, like Gecko) Chrome/108.0.0.0 Safari/537.36
@@ -737,70 +710,47 @@ https://ott-balancer.tvri.go.id/live/eds/SportHD/hls/SportHD.m3u8
 https://filex.me:8443/live/1234567/7654321/302264.ts
 
 #EXTINF:-1 group-title="ShareExt@Relax" tvg-logo="https://i.postimg.cc/J7Z0hB2q/ezgif-84287ddb8ead5208.png",TW: ELTA SPORTs 1 FHD
-http://31.43.191.125:8080/679598496/Gegw6m5XxWFw/158834
-
-
-#EXTINF:-1 group-title="ShareExt@Relax" tvg-logo="https://piceltaott-elta.cdn.hinet.net/upload/channel/101_a4004c6c910cbec6345fa2015981ebd7.png",ELTA SPORT 1 (play)
-http://50.7.233.114:8278/eltasport1_twn/playlist.m3u8
-
-#EXTINF:-1 group-title="ShareExt@Relax" tvg-logo="https://piceltaott-elta.cdn.hinet.net/upload/channel/105_d2b9e073bcef1bdd395bfd9da7c0d44e.png",ELTA SPORT 2 (play)
-http://50.7.233.114:8278/eltasport2_twn/playlist.m3u8
-
-#EXTINF:-1 group-title="ShareExt@Relax" tvg-logo="https://piceltaott-elta.cdn.hinet.net/upload/channel/110_b229b1679884f5fc34980fbbe48d7cc9.png",ELTA SPORT 3 (play)
-http://50.7.233.114:8278/eltasport3_twn/playlist.m3u8
-
-#EXTINF:-1 group-title="ShareExt@Relax" tvg-logo="https://piceltaott-elta.cdn.hinet.net/upload/channel/115_pic_20230908113540.png",ELTA SPORT 4 (play)
-http://50.7.233.114:8278/eltasports4_twn/playlist.m3u8
-
-#EXTINF:-1 group-title="ShareExt@Relax" tvg-logo="https://thumb.wikimedia.org/wikipedia/commons/thumb/4/49/DAZN_1.svg/330px-DAZN_1.svg.png",DAZN 1 TAIWAN (play)
-http://50.7.233.114:8278/dazn1_twn/playlist.m3u8
-
-#EXTINF:-1 group-title="ShareExt@Relax" tvg-logo="https://thumb.wikimedia.org/wikipedia/commons/thumb/7/76/DAZN_2.svg/330px-DAZN_2.svg.png",DAZN 2 TAIWAN (play)
-http://50.7.233.114:8278/dazn2_twn/playlist.m3u8
+http://31.43.191.125:8080/restream/restream/158834
 
 #EXTINF:-1 group-title="ShareExt@Relax" tvg-logo="https://i.postimg.cc/SQVBnQjy/ezgif-8da92bfb49f9eb8c.png",TVN SPORTS
 http://124.222.153.240/kakaotv/get_channel.php?channel=tvn_sports
 
-#EXTINF:-1 group-title="ShareExt@Relax" tvg-logo="https://logo.catvod.com/博斯無限台.png",BOSI UNLIMITED (play)
-http://50.7.233.114:8278/bosiunlimited_twn/playlist.m3u8
-
-
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/137.0.0.0 Mobile Safari/537.36
 #EXTINF:-1 group-title="ShareExt@Relax" tvg-logo="https://i.postimg.cc/P5RTyt7r/ezgif-8739420ec07149a5.png", ELTA SPORTS 2 (test)
-http://royaltv.world:25461/live/S1048/9886/31975.ts
+http://royaltv.world:25461/live/S1038/9863/31975.ts
 
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/137.0.0.0 Mobile Safari/537.36
 #EXTINF:-1 group-title="ShareExt@Relax" tvg-logo="https://i.postimg.cc/DZQ99Fxp/ezgif-8f9dbedb092ff151.png", ELTA SPORTS 3 (test)
-http://royaltv.world:25461/live/S1048/9886/32309.ts
+http://royaltv.world:25461/live/S1038/9863/32309.ts
 
 #EXTINF:-1 group-title="ShareExt@Relax" tvg-logo="https://i.postimg.cc/P5RTyt7r/ezgif-8739420ec07149a5.png",TW: ELTA SPORTs 2 FHD
-http://31.43.191.125:8080/679598496/Gegw6m5XxWFw/158835
+http://31.43.191.125:8080/restream/restream/158835
 #EXTINF:-1 group-title="ShareExt@Relax" tvg-logo="https://i.postimg.cc/DZQ99Fxp/ezgif-8f9dbedb092ff151.png",TW: ELTA SPORTs 3 FHD
-http://31.43.191.125:8080/679598496/Gegw6m5XxWFw/158836
+http://31.43.191.125:8080/restream/restream/158836
 #EXTINF:-1 group-title="ShareExt@Relax" tvg-logo="https://i.postimg.cc/DZQ99Fxp/ezgif-8f9dbedb092ff151.png",TW: ELTA Sports 4 FHD 
-http://31.43.191.125:8080/679598496/Gegw6m5XxWFw/158837
+http://31.43.191.125:8080/restream/restream/158837
 #EXTINF:-1 group-title="ShareExt@Relax" tvg-logo="https://i.postimg.cc/J7Z0hB2q/ezgif-84287ddb8ead5208.png", TW: ELTA Sports Max 1 FHD
-http://31.43.191.125:8080/679598496/Gegw6m5XxWFw/158879
+http://31.43.191.125:8080/restream/restream/158879
 #EXTINF:-1 group-title="ShareExt@Relax" tvg-logo="https://i.postimg.cc/P5RTyt7r/ezgif-8739420ec07149a5.png", TW: ELTA Sports Max 2 FHD
-http://31.43.191.125:8080/679598496/Gegw6m5XxWFw/158880
+http://31.43.191.125:8080/restream/restream/158880
 #EXTINF:-1 group-title="ShareExt@Relax" tvg-logo="https://i.postimg.cc/DZQ99Fxp/ezgif-8f9dbedb092ff151.png", TW: ELTA Sports Max 3 FHD
-http://31.43.191.125:8080/679598496/Gegw6m5XxWFw/158881
+http://31.43.191.125:8080/restream/restream/158881
 #EXTINF:-1 group-title="ShareExt@Relax" tvg-logo="https://i.postimg.cc/DZQ99Fxp/ezgif-8f9dbedb092ff151.png", TW: ELTA Sports Max 4 FHD
-http://31.43.191.125:8080/679598496/Gegw6m5XxWFw/158882
+http://31.43.191.125:8080/restream/restream/158882
 
 
 #EXTINF:-1 group-title="ShareExt@Relax" tvg-logo="https://i.ibb.co.com/N3HbgWQ/IMG-20220828-165715.jpg", TW: ELEVEN Sports 1 体育 1
-http://31.43.191.125:8080/679598496/Gegw6m5XxWFw/158832
+http://31.43.191.125:8080/restream/restream/158832
 #EXTINF:-1 group-title="ShareExt@Relax" tvg-logo="https://i.ibb.co.com/N3HbgWQ/IMG-20220828-165715.jpg", TW: DAZN 2 体育
-http://31.43.191.125:8080/679598496/Gegw6m5XxWFw/158833
+http://31.43.191.125:8080/restream/restream/158833
 #EXTINF:-1 group-title="ShareExt@Relax" tvg-logo="https://i.ibb.co.com/N3HbgWQ/IMG-20220828-165715.jpg", TW: Boss Tennis 博斯网球
-http://31.43.191.125:8080/679598496/Gegw6m5XxWFw/158780
+http://31.43.191.125:8080/restream/restream/158780
 #EXTINF:-1 group-title="ShareExt@Relax" tvg-logo="https://i.ibb.co.com/N3HbgWQ/IMG-20220828-165715.jpg", TW: Boss Sports 1 博斯运动1
-http://31.43.191.125:8080/679598496/Gegw6m5XxWFw/158776
+http://31.43.191.125:8080/restream/restream/158776
 #EXTINF:-1 group-title="ShareExt@Relax" tvg-logo="https://i.ibb.co.com/N3HbgWQ/IMG-20220828-165715.jpg", TW: Boss Sports 2 博斯运动2
-http://31.43.191.125:8080/679598496/Gegw6m5XxWFw/158777
+http://31.43.191.125:8080/restream/restream/158777
 #EXTINF:-1 group-title="ShareExt@Relax" tvg-logo="https://i.ibb.co.com/N3HbgWQ/IMG-20220828-165715.jpg", TW: Bosch Golf 1 博斯高球1
-http://31.43.191.125:8080/679598496/Gegw6m5XxWFw/158778
+http://31.43.191.125:8080/restream/restream/158778
 
 #EXTINF:-1 group-title="ShareExt@Relax" tvg-logo="https://i.ibb.co.com/N3HbgWQ/IMG-20220828-165715.jpg", HUB•SPORT 1 (SGP)
 http://31.43.191.125:8080/live/vip6821768502490/6c17bae55394/34778.ts
@@ -898,33 +848,6 @@ http://tv.cloudcdn.me/live.ts?channelId=93748&uid=10223&deviceSn=84F4AB37DF6E6&d
 
 #EXTINF:-1 group-title="ShareExt@Relax" tvg-logo="https://www.lyngsat.com/logo/tv/bb/bein-sports-2-qa.png",BEIN SPORTS 2 (cloud)
 http://tv.cloudcdn.me/live.ts?channelId=133114&uid=10223&deviceSn=84F4AB37DF6E6&deviceMac=00:1A:79:07:07:43
-
-
-#EXTINF:-1 group-title="ShareExt@Relax" tvg-logo="https://i.postimg.cc/cHkM287H/astro-badminton-my.png",ASTRO BADMINTON (astro)
-http://50.7.233.114:8278/go_badminton1/playlist.m3u8
-#EXTINF:-1 group-title="ShareExt@Relax" tvg-logo="http://www.lyngsat.com/logo/tv/aa/astro-badminton-2-my.png",ASTRO BADMINTON 2 (astro)
-http://50.7.233.114:8278/go_badminton2/playlist.m3u8
-#EXTINF:-1 group-title="ShareExt@Relax" tvg-logo="https://i.postimg.cc/nL3znTV8/spotv.png",SPOTV (astro)
-http://50.7.233.114:8278/go_spotv/playlist.m3u8
-#EXTINF:-1 group-title="ShareExt@Relax" tvg-logo="https://i.postimg.cc/PxcmKY7Q/spotv-2.png",SPOTV2 (astro)
-http://50.7.233.114:8278/go_spotv2/playlist.m3u8
-#EXTINF:-1 group-title="ShareExt@Relax" tvg-logo="https://i.postimg.cc/gkn1JysF/bein-sports-2-qa.png",BEINSPORTS 1 (astro)
-http://50.7.233.114:8278/Astrobein1/playlist.m3u8
-#EXTINF:-1 group-title="ShareExt@Relax" tvg-logo="https://i.postimg.cc/gkn1JysF/bein-sports-2-qa.png",BEINSPORTS 2 (astro)
-http://50.7.233.114:8278/Astrobein2/playlist.m3u8
-#EXTINF:-1 group-title="ShareExt@Relax" tvg-logo="https://i.postimg.cc/pdtSqwHV/bein-sports-3-qa.png",BEINSPORTS 3 (astro)
-http://50.7.233.114:8278/Astrobein3/playlist.m3u8
-#EXTINF:-1 group-title="ShareExt@Relax" tvg-logo="https://i.ibb.co.com/z7Qjj4R/ASTROTV-shareext-Group.png", ASTRO ARENA (astro)
-http://50.7.233.114:8278/Arena/playlist.m3u8
-#EXTINF:-1 group-title="ShareExt@Relax" tvg-logo="https://i.ibb.co.com/z7Qjj4R/ASTROTV-shareext-Group.png", ASTRO STADIUM (astro)
-http://50.7.233.114:8278/Arena2/playlist.m3u8
-#EXTINF:-1 group-title="ShareExt@Relax" tvg-logo="https://i.ibb.co.com/z7Qjj4R/ASTROTV-shareext-Group.png", ASTRO PREMIER LEAGUE (astro)
-http://50.7.233.114:8278/Assp1/playlist.m3u8
-#EXTINF:-1 group-title="ShareExt@Relax" tvg-logo="https://i.ibb.co.com/z7Qjj4R/ASTROTV-shareext-Group.png", ASTRO PREMIER LEAGUE 2 (astro)
-http://50.7.233.114:8278/Assp2/playlist.m3u8
-#EXTINF:-1 group-title="ShareExt@Relax" tvg-logo="https://i.ibb.co.com/z7Qjj4R/ASTROTV-shareext-Group.png", ASTRO SUPERSPORTS FOOTBALL (astro)
-http://50.7.233.114:8278/Assp4/playlist.m3u8
-
 
 #EXTINF:-1 group-title="ShareExt@Relax" tvg-logo="https://i.postimg.cc/MTMgzDH1/fox-sports-mexico-us-mx.png",FOX SPORTS
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
@@ -1064,9 +987,6 @@ http://38.75.136.137:98/gslb/dsdqpub/gefwq.m3u8?auth=testpub
 
 #EXTINF:-1 group-title="ShareExt@Relax" tvg-logo="https://www.lyngsat.com/logo/tv/gg/guangdong-sports-cn.png",GUANGDONG SPORTS
 http://107.150.60.122/live/gdty.m3u8
-
-#EXTINF:-1 group-title="ShareExt@Relax" tvg-logo="https://i.postimg.cc/D09J9S1H/ezgif-45454d562a05d634.png",VIDEOLAND SPORTS
-http://50.7.233.114:8278/videolandsport/playlist.m3u8
 
 #EXTINF:-1 group-title="ShareExt@Relax" tvg-logo="https://epg.v1.mk/logo/cctv5.png",CCTV5 hd
 http://38.75.136.137:98/gslb/dsdqpub/cctv5hd.m3u8?auth=testpub
