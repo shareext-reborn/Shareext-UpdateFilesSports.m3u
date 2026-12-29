@@ -674,6 +674,19 @@ http://31.43.191.125:8080/live/restream/restream/34327.ts
 #EXTINF:-1 group-title="ShareExt@Relax" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/c/c8/Indosiar_2015.svg/1280px-Indosiar_2015.svg.png", INDOSIAR_vip.2
 http://31.43.191.125:8080/live/vip9781785523997/cf645f65dca1/34327.ts
 
+
+#EXTINF:-1 tvg-logo="https://i.ibb.co.com/N3HbgWQ/IMG-20220828-165715.jpg" group-title="ShareExt@Relax", ANTV DIGITAL (T2)
+http://202.150.172.34:4000/play/antvdigitalt2
+#EXTINF:-1 tvg-logo="https://i.ibb.co.com/N3HbgWQ/IMG-20220828-165715.jpg" group-title="ShareExt@Relax", RCTI HD (T2)
+http://202.150.172.34:4000/play/rctihdt2
+#EXTINF:-1 tvg-logo="https://i.ibb.co.com/N3HbgWQ/IMG-20220828-165715.jpg" group-title="ShareExt@Relax", MNCTV HD (T2)
+http://202.150.172.34:4000/play/mnctvhdt2
+#EXTINF:-1 tvg-logo="https://i.ibb.co.com/N3HbgWQ/IMG-20220828-165715.jpg" group-title="ShareExt@Relax", GTV HD (T2)
+http://202.150.172.34:4000/play/gtvhdt2
+#EXTINF:-1 tvg-logo="https://i.ibb.co.com/N3HbgWQ/IMG-20220828-165715.jpg" group-title="ShareExt@Relax", iNEWS HD (T2)
+http://202.150.172.34:4000/play/inewshdt2
+
+
 #EXTINF:-1 group-title="ShareExt@Relax" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/c/c8/Indosiar_2015.svg/1280px-Indosiar_2015.svg.png", INDOSIAR (ID)
 http://mojitopeninsular.com//live/PHRJRAKE/251ZYGQP/1139211.ts
 #EXTINF:-1 tvg-logo="https://i.ibb.co.com/D8WHHTG/shareext-tvku-0nline.jpg" group-title="ShareExt@Relax", ANTV (ID)
@@ -4623,6 +4636,126 @@ https://bl.rutube.ru/livestream/362d68a2d5d5b48dbf23522573e64d57/index.m3u8?s=6b
  
 #EXTINF:-1 tvg-logo="https://i.imgur.com/H8eMXvf.png" group-title="SHAREEXT@LIVE||SPORTS",SKY SPORT TENNIS HD (RUTUBE) 
 https://bl.rutube.ru/livestream/5f5dc9d64b43dfc740e92f2bdf2b0d38/index.m3u8?s=wGBhgILq0m_ruFoAZOBOBw&e=2074182087&scheme=https
+
+#EXTINF:-1 cuid="" tvg-chno="" tvg-id="Sky.Sports.Football.HD.uk" tvg-logo="http://tv.team/images/chIcons/314.png" group-title="SHAREEXT@LIVE||SPORTS",Sky Sports Football 馃嚞馃嚙
+http://ua.1usd.tv:34000/ch314/mono.m3u8?token=1usdtv_com1.5v4CkMtaTkD7wOxmXzWvtuayo1lnRyMC858ktivV-hwHFNBEZp-WBd_G4xXJ8sV6
+
+#EXTINF:-1 cuid="" tvg-chno="" tvg-id="SkySp.Mix.HD.uk" tvg-logo="http://tv.team/images/chIcons/234.png" group-title="SHAREEXT@LIVE||SPORTS",Sky Sports Mix 馃嚞馃嚙
+http://ua.1usd.tv:34000/ch234/mono.m3u8?token=1usdtv_com1.5v4CkMtaTkD7wOxmXzWvtmHr93-YVchT_kBdj0t4PbmPGjF2lDUOK2ZU8iklUcqd
+
+#EXTINF:-1 cuid="" tvg-chno="" tvg-id="SkySpMainEvHD.uk" tvg-logo="http://tv.team/images/chIcons/335.png" group-title="SHAREEXT@LIVE||SPORTS",Sky Sports Main Event 馃嚞馃嚙
+http://ua.1usd.tv:34000/ch335/mono.m3u8?token=1usdtv_com1.5v4CkMtaTkD7wOxmXzWvtsqku8me-KmXsw4WKyd3pjAUe6X1gCLBfkAchNCkeW1j
+
+#EXTINF:-1 cuid="" tvg-chno="" tvg-id="SkySp.Racing.HD.uk" tvg-logo="http://tv.team/images/chIcons/1100.png" group-title="SHAREEXT@LIVE||SPORTS",Sky Sports Racing 馃嚞馃嚙
+http://ua.1usd.tv:34000/ch1100/mono.m3u8?token=1usdtv_com1.5v4CkMtaTkD7wOxmXzWvtjqhPkxkR22mvYP4u4RD4fusJwnemf_qao6Wuq72zES0
+
+#EXTINF:-1 cuid="" tvg-chno="" tvg-id="SkySp+.uk" tvg-logo="http://tv.team/images/chIcons/74.png" group-title="SHAREEXT@LIVE||SPORTS",Sky Sports+ 馃嚞馃嚙
+http://ua.1usd.tv:34000/ch074/mono.m3u8?token=1usdtv_com1.5v4CkMtaTkD7wOxmXzWvtnGoJfPU0089TTxu0tdNMFBdB4MRFZhUvSMxOb7snpp6
+
+#EXTINF:-1 cuid="" tvg-chno="" tvg-id="TNT.Sports.1.HD.uk" tvg-logo="http://tv.team/images/chIcons/236.png" group-title="SHAREEXT@LIVE||SPORTS",TNT Sport 1 馃嚞馃嚙
+http://ua.1usd.tv:34000/ch236/mono.m3u8?token=1usdtv_com1.5v4CkMtaTkD7wOxmXzWvtpVXZnhjxCH6CDCfMaRVc6RI7IFYFJS5bPVEkE5S3Zsm
+
+#EXTINF:-1 cuid="" tvg-chno="" tvg-id="TNT.Sports.2.HD.uk" tvg-logo="http://tv.team/images/chIcons/334.png" group-title="SHAREEXT@LIVE||SPORTS",TNT Sport 2 馃嚞馃嚙
+http://ua.1usd.tv:34000/ch334/mono.m3u8?token=1usdtv_com1.5v4CkMtaTkD7wOxmXzWvtrNCmp-MGfW11_pq5ETCtYQTq8fNz05uscqqtT9-KniM
+
+#EXTINF:-1 cuid="" tvg-chno="" tvg-id="TNT.Sports.3HD.uk" tvg-logo="http://tv.team/images/chIcons/233.png" group-title="SHAREEXT@LIVE||SPORTS",TNT Sport 3 馃嚞馃嚙
+http://ua.1usd.tv:34000/ch233/mono.m3u8?token=1usdtv_com1.5v4CkMtaTkD7wOxmXzWvtkwT58xCKGmUb76YLA0yX9SnAuOF3AErdGHBsSDLGYSl
+
+#EXTINF:-1 tvg-logo="http://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/USBD4200011W4_20240709T002126SQUARE.png" group-title="SHAREEXT@LIVE||SPORTS",RACING | Hagerty
+http://dqw6u0upa8l21.cloudfront.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-0etl87ne2tj77/Hagerty.m3u8
+
+#EXTINF:-1 tvg-logo="http://s3.aynaott.com/storage/7d20b575edc4e4b5276faa8c246e72a4" group-title="SHAREEXT@LIVE||SPORTS",Cricket Gold
+http://tvsen6.aynaott.com/M2W2UR49dmeKbZnmdRzN/index.m3u8?e=1784102529&u=ee5437a7-c16b-4700-b317-a41b77d5cba9&token=ae32567acc583949116a1ea5f4410044
+
+#EXTINF:-1 tvg-logo="http://s3.aynaott.com/storage/64de30d2df9b2a888cb73f17614a9a8b" group-title="SHAREEXT@LIVE||SPORTS",A sports (tvsen6)
+http://tvsen6.aynaott.com/zv68oqPDu7MZZwmHhRxt/index.m3u8?e=1784102512&u=ee5437a7-c16b-4700-b317-a41b77d5cba9&token=968935df4fd0678de5d7fe392c0610d9
+
+#EXTINF:-1 tvg-logo="http://s3.aynaott.com/storage/0a241a80bf51d2c3b3722531706ce086" group-title="SHAREEXT@LIVE||SPORTS",NBC Sports
+http://xumo-xumoent-vc-122-sjv70.fast.nbcuni.com/live/master.m3u8
+
+#EXTINF:-1 tvg-logo="http://s3.aynaott.com/storage/1aa37e387ed56a1260b285558eec7c46" group-title="SHAREEXT@LIVE||SPORTS",Sports Grid
+http://tvsen6.aynaott.com/SportsGrid/index.m3u8?e=1784102516&u=ee5437a7-c16b-4700-b317-a41b77d5cba9&token=805223f37eb8e43994f002e68e736eea
+
+#EXTINF:-1 tvg-logo="http://s3.aynaott.com/storage/495e1816602db61aa4c2a348a257bd0a" group-title="SHAREEXT@LIVE||SPORTS",Goal TV
+http://streams2.sofast.tv/sofastplayout/WiseM3U8_1/master.m3u8
+
+#EXTINF:-1 tvg-logo="http://s3.aynaott.com/storage/1a580ee2636a0c4761e623bc131ba7a6" group-title="SHAREEXT@LIVE||SPORTS",WOF 1
+http://mainstreammedia-worldoffreesportsintl-rakuten.amagi.tv/hls/amagi_hls_data_rakutenAA-mainstreammediafreesportsintl-rakuten/CDN/master.m3u8
+
+#EXTINF:-1 tvg-logo="http://s3.aynaott.com/storage/5128cd32518d5a9ba7a37e21947fd8fd" group-title="SHAREEXT@LIVE||SPORTS",Talk Sport
+http://tvsen6.aynaott.com/talkSPORT/index.m3u8?e=1784102522&u=ee5437a7-c16b-4700-b317-a41b77d5cba9&token=a3506be66a1595e3d3572c6fc3547dc7
+
+#EXTINF:-1 tvg-logo="http://s3.aynaott.com/storage/b54495ee3cdd53ddaa19d1f98120f488" group-title="SHAREEXT@LIVE||SPORTS",KTV Sport Plus
+http://kwtsplta.cdn.mangomolo.com/spl/smil:spl.stream.smil/chunklist.m3u8
+
+#EXTINF:-1 tvg-logo="http://s3.aynaott.com/storage/66bdaa21aba96de6d32a3515715f7502" group-title="SHAREEXT@LIVE||SPORTS",Marquee Sports Network
+http://tvsen6.aynaott.com/MarqueeSportsNetwork/index.m3u8?e=1784102523&u=ee5437a7-c16b-4700-b317-a41b77d5cba9&token=93bce8c31c0b8ab66f85c4aa716baae0
+
+#EXTINF:-1 tvg-logo="http://s3.aynaott.com/storage/39174e32d4f8d29a95c881637fe1ecdb" group-title="SHAREEXT@LIVE||SPORTS",More Then Sports TV
+http://mts1.iptv-playoutcenter.de/mts/mts-web/playlist.m3u8
+
+#EXTINF:-1 tvg-logo="http://s3.aynaott.com/storage/33f87783637fc95fdb8837ba9344c9e9" group-title="SHAREEXT@LIVE||SPORTS",MIXER|Oman Sports TV
+http://partneta.cdn.mgmlcdn.com/omsport/smil:omsport.stream.smil/chunklist.m3u8
+
+#EXTINF:-1 tvg-logo="http://bugsfreeweb.github.io/LiveTVCollector/BugsfreeLogo/default-logo.png" group-title="SHAREEXT@LIVE||SPORTS",MTRSPT
+http://amg02873-kravemedia-mtrspt1-sportstribal-ajosc.amagi.tv/playlist/amg02873-kravemedia-mtrspt1-sportstribal/playlist.m3u8
+
+#EXTINF:-1 tvg-logo="http://bugsfreeweb.github.io/LiveTVCollector/BugsfreeLogo/default-logo.png" group-title="SHAREEXT@LIVE||SPORTS",MIXER|Horse & Country
+http://hncfree-samsungau.amagi.tv/playlist.m3u8
+
+#EXTINF:-1 tvg-logo="http://bugsfreeweb.github.io/LiveTVCollector/BugsfreeLogo/default-logo.png" group-title="SHAREEXT@LIVE||SPORTS",Trace Sport
+http://lightning-tracesport-samsungau.amagi.tv/playlist.m3u8
+
+#EXTINF:-1 tvg-logo="http://a-sports.tv/assets/img/logo/A-Sports-Logo-final.webp" group-title="SHAREEXT@LIVE||SPORTS",--Live(A Sports)--
+http://tvsen6.aynaott.com/zv68oqPDu7MZZwmHhRxt/index.m3u8
+
+#EXTINF:-1 tvg-logo="http://bugsfreeweb.github.io/LiveTVCollector/BugsfreeLogo/default-logo.png" group-title="SHAREEXT@LIVE||SPORTS",MU.TV(FOOTBALL)--
+http://rmtv.akamaized.net/hls/live/2043154/rmtv-en-web/bitrate_3.m3u8
+
+#EXTINF:-1 tvg-logo="http://aimages.willow.tv/wlo_logo_200_200.jpg" group-title="SHAREEXT@LIVE||SPORTS",--Live(WiLLoW HD)--
+http://warm-caverns-48629-92fab798385f.herokuapp.com/http://d36r8jifhgsk5j.cloudfront.net/Willow_TV540p.m3u8
+
+#EXTINF:-1 tvg-logo="http://i.ibb.co/xSjB51j/aspor.png" group-title="SHAREEXT@LIVE||SPORTS",FB | A SPOR
+http://rnttwmjcin.turknet.ercdn.net/lcpmvefbyo/aspor/aspor_480p.m3u8
+
+#EXTINF:-1 tvg-logo="http://media.unreel.me/prod/freelivesports/logo/98403785-3bba-4f7d-bee8-0eada4d790c8" group-title="SHAREEXT@LIVE||SPORTS",FIGHT | MVMT Culture
+http://d15g7z5n3epv7t.cloudfront.net/v1/master/9d062541f2ff39b5c0f48b743c6411d25f62fc25/TheGrapplingNetwork-SportsTribal/236.m3u8
+
+#EXTINF:-1 tvg-logo="http://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/US350000231_20241119T020436SQUARE.png" group-title="SHAREEXT@LIVE||SPORTS",FIGHT | PFL
+http://d2w9b8sam7j3zv.cloudfront.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-5g55ahrn9ajah/v1/pfl_pflmma_1/samsungheadend_us/latest/main/hls/playlist.m3u8
+
+#EXTINF:-1 tvg-logo="http://media.unreel.me/prod/freelivesports/logo/aef93e60-809c-4253-8a6f-012ad4a18842" group-title="SHAREEXT@LIVE||SPORTS",GOLF | Golf Network
+http://streams2.sofast.tv/ptnr-sportstribal/genre-Sports/lang-English/ctgr-Sport/title-Golf_Network/sofastplayout/b7500c3f-bd94-4725-abfd-2644e004132c/manifest.m3u8
+
+#EXTINF:-1 tvg-logo="http://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/USBB400000145_20240924T225013SQUARE.png" group-title="SHAREEXT@LIVE||SPORTS",GOLF | GOLFPASS
+http://d2icntm6fhxrry.cloudfront.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-egqimi4i6n3rh/master.m3u8
+
+#EXTINF:-1 tvg-logo="http://a.jsrdn.com/hls/23055/fuel-tv-ww/logo_20231219_202054_68.png" group-title="SHAREEXT@LIVE||SPORTS",MIXER | FUEL TV
+http://amg01074-fueltv-fueltvemeaen-sportstribal-n7krp.amagi.tv/ts-eu-w1-n2/playlist/amg01074-fueltv-fueltvemeaen-sportstribal/playlist.m3u8
+
+#EXTINF:-1 tvg-logo="http://media.unreel.me/prod/sportsplus/logo/403787aa-0d0a-440c-9056-84226a5c4a82" group-title="SHAREEXT@LIVE||SPORTS",MIXER | Horse & Country
+http://sportstri-hncfree-sportstribal-rb7j8.amagi.tv/playlist/sportstri-hncfree-sportstribal/playlist.m3u8
+
+#EXTINF:-1 tvg-logo="http://media.unreel.me/prod/sportsplus/logo/be5d5d67-3049-4ab3-829e-eadac9a1c986" group-title="SHAREEXT@LIVE||SPORTS",MIXER | InTrouble
+http://amg00861-terninternation-introuble-sportstribal-sog8f.amagi.tv/ts-us-e2-n1/playlist/amg00861-terninternation-introuble-sportstribal/playlist.m3u8
+
+#EXTINF:-1 tvg-logo="http://s3.aynaott.com/storage/66bdaa21aba96de6d32a3515715f7502" group-title="SHAREEXT@LIVE||SPORTS",MIXER | Marquee Sports Network
+http://tvsen6.aynaott.com/MarqueeSportsNetwork/index.m3u8
+
+#EXTINF:-1 tvg-logo="http://i.imgur.com/X5X3tKC.png" group-title="SHAREEXT@LIVE||SPORTS",MIXER | Sport 1
+http://212.102.38.45/live/test_sport1_25p/playlist.m3u8
+
+#EXTINF:-1 tvg-logo="http://i.imgur.com/UxflVoU.png" group-title="SHAREEXT@LIVE||SPORTS",MIXER | Sport 2
+http://212.102.38.45/live/test_sport_2/playlist.m3u8
+
+#EXTINF:-1 tvg-logo="http://static.wikia.nocookie.net/logopedia/images/b/bd/SPORTSGRID_LOGO_BLACK_RED_LOGO.svg" group-title="SHAREEXT@LIVE||SPORTS",MIXER | SportsGrid
+http://sportsgrid-tribal.amagi.tv/playlistR432p.m3u8
+
+#EXTINF:-1 tvg-logo="http://i.imgur.com/LmkNt3v.png" group-title="SHAREEXT@LIVE||SPORTS",MIXER | Unbeaten Sports Channel
+http://d1t5afz6qed3xk.cloudfront.net/Unbeaten.m3u8
+
+#EXTINF:-1 tvg-logo="http://media.unreel.me/prod/sportsplus/logo/ef4c576d-49fb-4997-afe1-55f0b11d7982" group-title="SHAREEXT@LIVE||SPORTS",MIXER | World of Freesports
+http://amg01866-mainstreammedia-freesportsinc-sportstribal-b3zdo.amagi.tv/ts-eu-w1-n2/playlist/amg01866-mainstreammedia-freesportsinc-sportstribal/playlist.m3u8
 
 #EXTINF:-1 tvg-id="DAZN1" group-title="SHAREEXT@LIVE||SPORTS" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSzan_nkRisBWdBX0WdMP_UUYpUVBonbslwjwSRaDbGqw&s=10",DAZN 
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (iPhone14,6; U; CPU iPhone OS 15_4 like Mac OS X) AppleWebKit/602.1.50 (KHTML, like Gecko) Version/10.0 Mobile/19E241 Safari/602.1
